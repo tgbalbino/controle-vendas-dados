@@ -1,6 +1,16 @@
 {
-  "versao": 8,
+  "versao": 9,
   "campos": [
+    {"tela":"CONSULTA_DFE_RECEBIDO","campo":"AUTORIZACAO_UTC","rotulo":"Autorização","tipo":"DATA"},
+    {"tela":"CONSULTA_DFE_RECEBIDO","campo":"EMISSAO_UTC","rotulo":"Emissão","tipo":"DATA"},
+    {"tela":"CONSULTA_DFE_RECEBIDO","campo":"NOME_EMITENTE","rotulo":"Emitente","tipo":"TEXTO"},
+    {"tela":"CONSULTA_DFE_RECEBIDO","campo":"CHAVE","rotulo":"Chave de acesso","tipo":"TEXTO"},
+    {"tela":"CONSULTA_DFE_RECEBIDO","campo":"STATUS_FISCAL","rotulo":"Situação fiscal","tipo":"TEXTO"},
+    {"tela":"CONSULTA_DFE_RECEBIDO","campo":"MANIFESTACAO","rotulo":"Manifestação vigente","tipo":"NUMERO"},
+    {"tela":"CONSULTA_DFE_RECEBIDO","campo":"LIMITE_UTC","rotulo":"Prazo para confirmar","tipo":"DATA"},
+    {"tela":"CONSULTA_DFE_RECEBIDO","campo":"FILA","rotulo":"Solicitação","tipo":"TEXTO"},
+    {"tela":"CONSULTA_DFE_RECEBIDO","campo":"XML_COMPLETO","rotulo":"XML completo","tipo":"NUMERO"},
+    {"tela":"CONSULTA_DFE_RECEBIDO","campo":"IDENTRADA","rotulo":"Compra vinculada","tipo":"NUMERO"},
     {"tela":"CONSULTA_NFE","campo":"DT_EMISSAO_XML","rotulo":"Emissão (XML)","tipo":"DATA"},
     {"tela":"CONSULTA_NFE","campo":"DT_MOVIMENTO_XML","rotulo":"Saída/entrada (XML)","tipo":"DATA"},
     {"tela":"CONSULTA_NFE","campo":"DIRECAO_DOCUMENTO","rotulo":"Entrada/saída própria","tipo":"TEXTO"},
