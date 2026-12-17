@@ -1,5 +1,5 @@
 {
-  "versao": 11,
+  "versao": 12,
   "campos": [
     {"tela":"CONSULTA_DFE_RECEBIDO","campo":"AUTORIZACAO_UTC","rotulo":"Autorização","tipo":"DATA"},
     {"tela":"CONSULTA_DFE_RECEBIDO","campo":"EMISSAO_UTC","rotulo":"Emissão","tipo":"DATA"},
@@ -30,6 +30,7 @@
     {"tela":"*","campo":"CLI","rotulo":"Cliente","tipo":"BOOLEANO","valor_sim":"S","rotulo_sim":"Sim (S)","valor_nao":"N","rotulo_nao":"N\u00e3o (N)"},
     {"tela":"*","campo":"FOR","rotulo":"Fornecedor","tipo":"BOOLEANO","valor_sim":"S","rotulo_sim":"Sim (S)","valor_nao":"N","rotulo_nao":"N\u00e3o (N)"},
     {"tela":"*","campo":"VEN","rotulo":"Vendedor","tipo":"BOOLEANO","valor_sim":"S","rotulo_sim":"Sim (S)","valor_nao":"N","rotulo_nao":"N\u00e3o (N)"},
+    {"tela":"*","campo":"TRA","rotulo":"Transportadora","tipo":"BOOLEANO","valor_sim":"S","rotulo_sim":"Sim (S)","valor_nao":"N","rotulo_nao":"N\u00e3o (N)"},
     {"tela":"*","campo":"MEC","rotulo":"Mec\u00e2nico/T\u00e9cnico","tipo":"BOOLEANO","valor_sim":"S","rotulo_sim":"Sim (S)","valor_nao":"N","rotulo_nao":"N\u00e3o (N)"},
     {"tela":"*","campo":"SEM_PESO","rotulo":"Sem peso (revenda)","tipo":"BOOLEANO","valor_sim":"S","rotulo_sim":"Sim","valor_nao":"N","rotulo_nao":"N\u00e3o"},
     {"tela":"*","campo":"SEM_PESO_BRUTO","rotulo":"Sem peso bruto","tipo":"BOOLEANO","valor_sim":"S","rotulo_sim":"Sim","valor_nao":"N","rotulo_nao":"N\u00e3o"},
